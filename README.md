@@ -1,16 +1,17 @@
-## Hi there 👋
+## 👋 Hi, I'm an AI Engineer
 
-<!--
-**Dominionai/Dominionai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build intelligent systems and scalable AI-powered applications.
 
-Here are some ideas to get you started:
+### 🚀 Core Expertise
+- **Languages & Foundations:** Python, Data Structures & Algorithms  
+- **Backend & APIs:** FastAPI  
+- **Databases:** MySQL  
+- **AI/ML:** Machine Learning, Deep Learning, NLP  
+- **Generative AI:** LLMs, GenAI, Agentic AI, MCP  
+- **DevOps & Deployment:** Docker, MLOps  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 Focus
+Designing and deploying AI systems that solve real-world problems — from intelligent agents to production-ready ML pipelines.
+
+---
+⭐ Always learning. Always building.
